@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_bg" android:orientation="vertical" android:paddingBottom="8dp" android:paddingEnd="14dp" android:paddingStart="16dp" android:paddingTop="6dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="32dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:id="@+id/title" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:ellipsize="end" android:gravity="center_vertical" android:singleLine="true" android:text="SIM Switch" android:textColor="@color/soft" android:textSize="13sp" />
+        <ImageView android:id="@+id/refresh" android:layout_width="40dp" android:layout_height="32dp" android:contentDescription="Refresh" android:padding="6dp" android:src="@drawable/ic_refresh" />
+    </LinearLayout>
+    <TextView android:id="@+id/setup" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="Tap to pick your SIMs" android:textColor="@color/ink" android:textSize="15sp" />
+    <LinearLayout android:id="@+id/rows" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/name_a" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:singleLine="true" android:textColor="@color/ink" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/state_a" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:singleLine="true" android:textColor="@color/soft" android:textSize="12sp" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="48dp" android:layout_height="38dp" android:layout_marginStart="6dp">
+                <TextView android:id="@+id/toggle_a" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_off" android:gravity="center" android:singleLine="true" android:text="Off" android:textColor="@color/ink" android:textSize="13sp" android:textStyle="bold" />
+                <TextView android:id="@+id/toggle_a_on" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_on" android:gravity="center" android:singleLine="true" android:text="On" android:textColor="@color/on_accent" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="52dp" android:layout_height="38dp" android:layout_marginStart="6dp">
+                <TextView android:id="@+id/data_a" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_off" android:gravity="center" android:singleLine="true" android:text="Data" android:textColor="@color/ink" android:textSize="13sp" android:textStyle="bold" />
+                <TextView android:id="@+id/data_a_on" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_on" android:gravity="center" android:singleLine="true" android:text="Data" android:textColor="@color/on_accent" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="52dp" android:layout_height="38dp" android:layout_marginStart="6dp">
+                <TextView android:id="@+id/only_a" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_off" android:gravity="center" android:singleLine="true" android:text="Only" android:textColor="@color/ink" android:textSize="13sp" android:textStyle="bold" />
+                <TextView android:id="@+id/only_a_on" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_on" android:gravity="center" android:singleLine="true" android:text="Only" android:textColor="@color/on_accent" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/name_b" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:singleLine="true" android:textColor="@color/ink" android:textSize="15sp" android:textStyle="bold" />
+                <TextView android:id="@+id/state_b" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:singleLine="true" android:textColor="@color/soft" android:textSize="12sp" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="48dp" android:layout_height="38dp" android:layout_marginStart="6dp">
+                <TextView android:id="@+id/toggle_b" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_off" android:gravity="center" android:singleLine="true" android:text="Off" android:textColor="@color/ink" android:textSize="13sp" android:textStyle="bold" />
+                <TextView android:id="@+id/toggle_b_on" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_on" android:gravity="center" android:singleLine="true" android:text="On" android:textColor="@color/on_accent" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="52dp" android:layout_height="38dp" android:layout_marginStart="6dp">
+                <TextView android:id="@+id/data_b" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_off" android:gravity="center" android:singleLine="true" android:text="Data" android:textColor="@color/ink" android:textSize="13sp" android:textStyle="bold" />
+                <TextView android:id="@+id/data_b_on" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_on" android:gravity="center" android:singleLine="true" android:text="Data" android:textColor="@color/on_accent" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="52dp" android:layout_height="38dp" android:layout_marginStart="6dp">
+                <TextView android:id="@+id/only_b" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_off" android:gravity="center" android:singleLine="true" android:text="Only" android:textColor="@color/ink" android:textSize="13sp" android:textStyle="bold" />
+                <TextView android:id="@+id/only_b_on" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/pill_on" android:gravity="center" android:singleLine="true" android:text="Only" android:textColor="@color/on_accent" android:textSize="13sp" android:textStyle="bold" android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

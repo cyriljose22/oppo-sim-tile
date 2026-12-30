@@ -1,9 +1,4 @@
-.gradle/
 build/
-local.properties
-.idea/
-*.iml
-.DS_Store
-*.log
 *.apk
-release-notes-*.txt
+*.keystore
+*.jks

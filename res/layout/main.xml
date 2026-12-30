@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SIM Switch" android:textColor="@color/ink" android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:id="@+id/message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:minLines="1" android:textColor="@color/soft" android:textSize="15sp" />
+        <LinearLayout android:id="@+id/step_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/card" android:orientation="vertical" android:padding="16dp">
+            <TextView android:id="@+id/step_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/ink" android:textSize="15sp" />
+            <Button android:id="@+id/step" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="12dp" android:background="@drawable/pill_on" android:stateListAnimator="@null" android:textAllCaps="false" android:textColor="@color/on_accent" android:textSize="15sp" />
+        </LinearLayout>
+        <include android:id="@+id/row_a" layout="@layout/sim_row" />
+        <include android:id="@+id/row_b" layout="@layout/sim_row" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Use only this: turns that SIM on, moves data to it, then turns the other one off. If the new SIM does not come on, the other one stays on." android:textColor="@color/soft" android:textSize="14sp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="You get no calls, SMS or OTPs on a SIM that is off." android:textColor="@color/soft" android:textSize="14sp" />
+        <Button android:id="@+id/reload" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="?android:attr/selectableItemBackground" android:stateListAnimator="@null" android:text="Read SIMs again" android:textAllCaps="false" android:textColor="@color/accent" android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
